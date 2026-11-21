@@ -1,30 +1,13 @@
-/*
-    Formation javascript
-    Présentation des types de données
-    var (DEPRECATED)
-    let pour déclarer des variables
-    const pour déclarer des constantes
-*/
-var entier;
-entier = 10; // formater le code
+let resultat = 0;
+const FIRST_NUMBER = 10;
+const SECOND_BUMBER = 20;
 
-console.log(typeof entier, entier);
+resultat = FIRST_NUMBER + SECOND_BUMBER;
 
-var reel = 10.45;
-console.log(typeof reel, reel);
+// le resultat doit être 30
+console.log("La somme", resultat);
 
-let chaineDeCaractere = "Joel";
-console.log(typeof chaineDeCaractere, chaineDeCaractere);
+resultat = FIRST_NUMBER * SECOND_BUMBER;
 
-const PI = 22 / 7;
-console.log(typeof PI, PI);
-
-const OTHER_PI = 3.14;
-console.log(OTHER_PI);
-
-const IS_TRAINER = true;
-console.log(typeof IS_TRAINER, IS_TRAINER);
-
-// Tableau de nombre
-let numbers = [10, 3, 4, 35];
-console.log(typeof numbers, numbers);
+// le resultat doit être 200
+console.log("Le produit", resultat);
