@@ -1,13 +1,14 @@
-let resultat = 0;
-const FIRST_NUMBER = 10;
-const SECOND_BUMBER = 20;
+// lire et afficher le contenu de la balise h1
+const contentsOfH1tags = document.getElementsByTagName("h1");
 
-resultat = FIRST_NUMBER + SECOND_BUMBER;
+// afficher le contenu des balises h1
+console.log(contentsOfH1tags);
 
-// le resultat doit être 30
-console.log("La somme", resultat);
+// contenu de la première balise h1
+let firstH1 = contentsOfH1tags[0];
+console.log(firstH1.innerHTML);
 
-resultat = FIRST_NUMBER * SECOND_BUMBER;
-
-// le resultat doit être 200
-console.log("Le produit", resultat);
+// libelle du bouton
+let button = document.getElementById("calculer");
+let buttonLabel = button.innerText;
+console.log(buttonLabel);
