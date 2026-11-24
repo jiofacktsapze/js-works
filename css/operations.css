@@ -1,0 +1,52 @@
+body {
+    background-color: #d7dde0;
+}
+
+form {
+    width: 300px;
+    margin: 0 auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #ebb505;
+    border-radius: 8px;
+}
+h1 {
+    text-align: center;
+}
+
+p {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+div  {
+    color: #3fd6a4;
+    padding: 10px;
+    text-decoration: #000000;
+}
+
+div > input, button, select {
+    width: 100%;
+}
+
+input {
+    padding: 10px;
+    border-radius: 30px;
+    margin-top: 5px;
+}
+
+select {
+    padding: 10px;
+    border-radius: 30px;
+    margin-top: 5px;
+}
+
+button {
+    padding: 10px;
+    color: #ffffff;
+    background-color: #3033db;
+    border-radius: 10px;
+}
