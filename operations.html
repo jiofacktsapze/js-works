@@ -15,21 +15,21 @@
     <div class="container">
       <div class="bg-warning w-50 m-auto p-4">
         <h1>Travaux Pratiques: Les méthodes</h1>
-        <form class="bg-warning">
+        <form class="bg-warning" onsubmit="calculer(event)">
           <div class="mb-3">
-            <label for="premierNombre" class="form-label">Premier nombre</label>
+            <label for="firstNumber" class="form-label">Premier nombre</label>
             <input
               type="number"
               class="form-control rounded-pill"
-              id="premierNombre"
+              id="firstNumber"
             />
           </div>
           <div class="mb-3">
-            <label for="secondNombre" class="form-label">Second nombre</label>
+            <label for="secondNumber" class="form-label">Second nombre</label>
             <input
               type="number"
               class="form-control rounded-pill"
-              id="secondNombre"
+              id="secondNumber"
             />
           </div>
           <div class="mb-3">
@@ -37,8 +37,8 @@
             <select class="form-control rounded-pill" id="operation">
               <option>Sélectionner…</option>
               <option value="1">Addition</option>
-              <option value="2">Soustraction</option>
-              <option value="3">Multiplication</option>
+              <option value="2">Multiplication</option>
+              <option value="3">Soustraction</option>
             </select>
           </div>
           <div class="d-grid gap-2 rounded-pill">
@@ -46,6 +46,7 @@
               Calculer
             </button>
           </div>
+          <p id="result"></p>
         </form>
       </div>
     </div>
