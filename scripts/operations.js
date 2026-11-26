@@ -13,15 +13,33 @@ function calculer(event) {
   const selectedOperation = operation.value;
   console.log(selectedOperation);
   let result = 0;
-  if (selectedOperation == 1) {
+
+  console.log(typeof selectedOperation);
+
+  if (Number(selectedOperation) === 1) {
     result = 1 * valueOfFirstNumberInput + 1 * valueOfSecondNumberInput;
-  } else if (selectedOperation == 2) {
+  } else if (Number(selectedOperation) === 2) {
     result = Number(valueOfFirstNumberInput) * Number(valueOfSecondNumberInput);
   } else {
     result = Number(valueOfFirstNumberInput) - Number(valueOfSecondNumberInput);
   }
 
-  console.log(result);
+  console.log("result" + " " + result);
+  const name = document.getElementById("name");
+  const valueOfNameInput = name.value;
+  console.log(`Name: ${valueOfNameInput}`);
 
-  document.getElementById("result").innerHTML = result;
+  // Initiales
+  const firstNameAndLastName = valueOfNameInput.split(" ");
+  const initiales = `${firstNameAndLastName[0][0]}${firstNameAndLastName[1][0]}`;
+
+  // concatenation
+  let nameAndResult = valueOfNameInput + " " + result;
+  nameAndResult = `${initiales} ${result}`;
+
+  // longueur d'une chaîne
+  const length = nameAndResult.length;
+  console.log(length);
+
+  document.getElementById("result").innerHTML = nameAndResult;
 }
