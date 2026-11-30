@@ -32,10 +32,43 @@ function calculer(event) {
   // Initiales
   const firstNameAndLastName = valueOfNameInput.split(" ");
   const initiales = `${firstNameAndLastName[0][0]}${firstNameAndLastName[1][0]}`;
+  console.log(`Initiales: ${initiales}`);
 
   // concatenation
-  let nameAndResult = valueOfNameInput + " " + result;
+  let nameAndResult;
   nameAndResult = `${initiales} ${result}`;
+
+  if (Number(selectedOperation) === 1) {
+    nameAndResult =
+      valueOfNameInput +
+      " " +
+      "La somme de " +
+      1 * valueOfFirstNumberInput +
+      " et " +
+      1 * valueOfSecondNumberInput +
+      " est " +
+      result;
+  } else if (Number(selectedOperation) === 2) {
+    nameAndResult =
+      valueOfNameInput +
+      " " +
+      "Le produit de " +
+      Number(valueOfFirstNumberInput) +
+      " et " +
+      Number(valueOfSecondNumberInput) +
+      " est " +
+      result;
+  } else {
+    nameAndResult =
+      valueOfNameInput +
+      " " +
+      "Le reste de " +
+      Number(valueOfFirstNumberInput) +
+      " et " +
+      Number(valueOfSecondNumberInput) +
+      " est " +
+      result;
+  }
 
   // longueur d'une chaîne
   const length = nameAndResult.length;
